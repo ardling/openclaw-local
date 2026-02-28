@@ -1,3 +1,5 @@
+# Original https://github.com/openclaw/openclaw/blob/main/docker-compose.yml
+
 services:
   openclaw-gateway:
     build:
@@ -14,8 +16,8 @@ services:
       # CLAUDE_WEB_COOKIE: ${CLAUDE_WEB_COOKIE}
     volumes:
       - ${OPENCLAW_CONFIG_DIR}:/home/node/.openclaw
-      - ${OPENCLAW_WORKSPACE_DIR}:/home/node/workspace
-      - "~/projects/home-manager-configs:/home/node/projects/home-manager-configs"
+      - ${OPENCLAW_WORKSPACE_DIR}:/home/node/.openclaw/workspace
+      - "~/projects/home-manager-configs:/home/node/.openclaw/workspace/projects/home-manager-configs"
     ports:
       - "${OPENCLAW_GATEWAY_PORT:-18789}:18789"
       - "${OPENCLAW_BRIDGE_PORT:-18790}:18790"

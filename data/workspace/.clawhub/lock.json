@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "ddg-web-search": {
+      "version": "1.0.0",
+      "installedAt": 1771851155947
+    },
+    "github": {
+      "version": "1.0.0",
+      "installedAt": 1771854791223
+    },
+    "youtube-watcher": {
+      "version": "1.0.0",
+      "installedAt": 1771867532990
+    }
+  }
+}
